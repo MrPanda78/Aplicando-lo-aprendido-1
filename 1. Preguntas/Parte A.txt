@@ -1,0 +1,32 @@
+1. Generalización simbólica (reglas escritas del lenguaje):
+
+JavaScript tiene una sintaxis inspirada en C (uso de llaves {}, punto y coma ;, operadores aritméticos y lógicos).
+
+Incluye estructuras de control clásicas de la programación estructurada:
+
+Secuencia: instrucciones que se ejecutan una detrás de otra.
+
+Selección: if, else if, else, y switch.
+
+Iteración: for, while, do…while.
+
+Tipado dinámico (no requiere declarar el tipo de las variables).
+
+Variables declaradas con var, let y const.
+
+Uso de funciones como bloques modulares (subprogramas).
+
+Reglas de alcance (scope) y hoisting.
+
+
+2. Creencias de los profesionales:
+
+Se cree que JavaScript es ligero y rápido de aprender en comparación con otros lenguajes.
+
+Muy flexible por ser de tipado dinámico y tolerante con errores leves (ejemplo: no necesitas definir tipos).
+
+Gran portabilidad: cualquier navegador moderno lo interpreta sin necesidad de compilación adicional.
+
+Se considera bueno para prototipado rápido gracias a su simplicidad y disponibilidad inmediata.
+
+Frente a otros lenguajes estructurados (como C o Pascal), se cree que es más accesible, ya que evita compiladores pesados y tiene un entorno de ejecución inmediato (el navegador o Node.js).

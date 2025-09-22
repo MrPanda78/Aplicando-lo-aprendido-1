@@ -1,0 +1,40 @@
+1. ¿Sintaxis y semántica bien definida? ¿Existe documentación oficial?
+Sí, la sintaxis está definida en el estándar ECMAScript (ECMA-262). Existe documentación oficial (por ejemplo, en MDN Web Docs
+ y el estándar de ECMA).
+
+2. ¿Es posible comprobar el código producido?
+Sí. Al ser interpretado, se puede ejecutar en navegadores o en Node.js, con resultados inmediatos. También existen herramientas como linters (eslint) para análisis estático.
+
+3. ¿Es confiable?
+Relativamente. La confiabilidad depende del programador porque el tipado dinámico puede provocar errores en tiempo de ejecución. No obstante, la comunidad y las herramientas modernas (TypeScript, pruebas unitarias, linters) ayudan a mejorar la confiabilidad.
+
+4. ¿Es ortogonal?
+No del todo. La ortogonalidad implica que las características del lenguaje se puedan combinar sin restricciones arbitrarias. En JavaScript hay excepciones:
+
+El comportamiento de == (comparación débil) no siempre es intuitivo.
+
+El var tiene hoisting y reglas de scope distintas a let y const.
+
+Algunos constructores (new Array(10)) no se comportan igual que literales ([10]).
+
+5. Consistencia y uniformidad
+
+Tiene inconsistencias históricas (ej: null y undefined, coerciones automáticas, diferencias entre == y ===).
+
+Sin embargo, los últimos estándares ECMAScript han buscado uniformidad (ejemplo: let y const corrigen problemas de var).
+
+6. ¿Es extensible? ¿Hay subconjuntos?
+Sí.
+
+Extensible: puedes crear librerías y frameworks fácilmente.
+
+Subconjuntos: existen versiones reducidas o restricciones, como "Strict Mode" ('use strict') que limita el lenguaje a un subconjunto más seguro.
+
+7. ¿El código producido es transportable?
+Sí, es uno de sus puntos fuertes.
+
+Se ejecuta en cualquier navegador moderno, en cualquier sistema operativo.
+
+Con Node.js también corre en servidores.
+
+Su transportabilidad es mayor que la de muchos lenguajes compilados.
